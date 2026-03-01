@@ -1,0 +1,60 @@
+# Dependencies
+node_modules/
+
+# Build output
+coverage/
+.nyc_output/
+*.tsbuildinfo
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Capacitor / Android
+android/.gradle/
+android/build/
+android/**/build/
+android/local.properties
+
+# Capacitor / iOS
+ios/.build/
+ios/DerivedData/
+ios/**/*.xcworkspace/
+ios/**/*.xcodeproj/project.xcworkspace/xcuserdata/
+ios/**/*.xcodeproj/xcuserdata/
+ios/**/*.xcuserdatad/
+ios/**/*.xcuserstate
+
+# Example app
+example-app/node_modules/
+example-app/dist/
+example-app/.vite/
+example-app/android/.gradle/
+example-app/android/build/
+example-app/android/**/build/
+example-app/android/local.properties
+example-app/ios/App/build/
+example-app/ios/App/DerivedData/
+example-app/ios/App/Pods/
+example-app/ios/App/Podfile.lock
+example-app/ios/App/App.xcworkspace/
+example-app/ios/App/App.xcodeproj/project.xcworkspace/xcuserdata/
+example-app/ios/App/App.xcodeproj/xcuserdata/
+example-app/ios/App/**/*.xcuserdatad/
+example-app/ios/App/**/*.xcuserstate
+android/.cxx/
+example-app/android/.cxx/
