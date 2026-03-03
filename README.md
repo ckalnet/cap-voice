@@ -54,7 +54,9 @@ See [`ios/Sources/CapVoicePlugin/models/README.md`](ios/Sources/CapVoicePlugin/m
 * [`isListening()`](#islistening)
 * [`checkPermissions()`](#checkpermissions)
 * [`requestPermissions()`](#requestpermissions)
-* [`addListener('transcriptUpdate', ...)`](#addlistener-transcriptupdate-)
+* [`addListener('transcriptUpdate', ...)`](#addlistenertranscriptupdate-)
+* [`removeAllListeners()`](#removealllisteners)
+* [Interfaces](#interfaces)
 
 </docgen-index>
 
