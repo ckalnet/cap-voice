@@ -1,0 +1,24 @@
+{
+  "originHash" : "0db532f698affcbe4d8c21b311ebe4c96136e12c0ad53fb97338c1389b02e2c1",
+  "pins" : [
+    {
+      "identity" : "capacitor-swift-pm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ionic-team/capacitor-swift-pm.git",
+      "state" : {
+        "revision" : "596259033e94829dffc552a40e7129262122995e",
+        "version" : "8.0.0"
+      }
+    },
+    {
+      "identity" : "moonshine-swift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/moonshine-ai/moonshine-swift/",
+      "state" : {
+        "revision" : "1b99ab3a0c981bf8b761d519e3f638fb820a5490",
+        "version" : "0.0.49"
+      }
+    }
+  ],
+  "version" : 3
+}

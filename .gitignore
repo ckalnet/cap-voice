@@ -59,3 +59,5 @@ example-app/ios/App/**/*.xcuserdatad/
 example-app/ios/App/**/*.xcuserstate
 android/.cxx/
 example-app/android/.cxx/
+android/src/main/assets/models/*
+ios/Sources/CapVoicePlugin/models/*
